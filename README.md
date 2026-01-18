@@ -79,7 +79,7 @@ I value **clean code, system thinking, and long-term maintainability** over quic
 ---
 
 ## 📫 Connect With Me
-- GitHub: [@oves-nadaf](https://github.com/oves-nadaf)
+- GitHub: [@0ves](https://github.com/0ves)
 
 ---
 
